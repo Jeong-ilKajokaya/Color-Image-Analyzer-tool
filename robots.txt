@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Tell search engines where your sitemap is
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://color-image-analyzer-tool.netlify.app/sitemap.xml
