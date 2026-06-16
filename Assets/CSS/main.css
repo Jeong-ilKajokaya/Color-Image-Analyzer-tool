@@ -1,0 +1,13 @@
+/* ===== Base ===== */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #111827;
+    background: #ffffff;
+}
+
+.container {
+    width: min(900px, 90%);
+    margin: 0 auto;
+}
