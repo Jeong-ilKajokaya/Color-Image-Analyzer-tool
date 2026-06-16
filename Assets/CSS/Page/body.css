@@ -1,0 +1,77 @@
+/* ===== Analyzer Layout ===== */
+
+#analyzer {
+    padding: 3rem 0;
+}
+
+#analyzer h2 {
+    margin-bottom: 1.5rem;
+}
+
+/* Shared panel style */
+.panel {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+/* ===== Panel 1: Image Area ===== */
+
+.panel-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 300px;
+    max-height: 600px;
+
+    overflow: hidden;
+    position: relative;
+}
+
+.panel-image img {
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+    display: none;
+}
+
+/* placeholder text */
+.placeholder {
+    color: #9ca3af;
+    font-size: 0.95rem;
+}
+
+/* ===== Panel 2: Color Area ===== */
+
+.panel-colors {
+    min-height: 180px;
+}
+
+/* responsive color grid */
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 12px;
+
+    margin-top: 1rem;
+}
+
+/* color blocks */
+.color-box {
+    height: 90px;
+    border-radius: 10px;
+
+    background: #e5e7eb;
+    transition: transform 0.2s ease;
+}
+
+.color-box:hover {
+    transform: scale(1.05);
+}
