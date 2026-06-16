@@ -1,13 +1,158 @@
-/* ===== Base ===== */
+/* ===== CSS Reset ===== */
 
-body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #111827;
-    background: #ffffff;
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Root Variables ===== */
+
+:root {
+    /* Colors */
+    --color-text: #111827;
+    --color-text-light: #4b5563;
+    --color-heading: #111827;
+
+    --color-background: #ffffff;
+    --color-surface: #f9fafb;
+
+    --color-border: #e5e7eb;
+
+    /* Morning Brew Inspired Accent */
+    --color-accent: #ffcd1f;
+    --color-accent-dark: #f4b400;
+
+    /* Typography */
+    --font-body: Arial, Helvetica, sans-serif;
+
+    --line-height: 1.7;
+
+    /* Layout */
+    --content-width: 900px;
+
+    /* Spacing Scale */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 2rem;
+    --space-lg: 4rem;
+    --space-xl: 6rem;
+}
+
+/* ===== Base ===== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background: var(--color-background);
+
+    font-size: 1rem;
+    line-height: var(--line-height);
+
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ===== Layout ===== */
+
 .container {
-    width: min(900px, 90%);
-    margin: 0 auto;
+    width: min(var(--content-width), 90%);
+    margin-inline: auto;
+}
+
+/* ===== Typography ===== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-heading);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h3 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+p {
+    margin-bottom: var(--space-sm);
+    color: var(--color-text-light);
+}
+
+ul,
+ol {
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* ===== Links ===== */
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+a:hover {
+    opacity: 0.75;
+}
+
+/* ===== Images ===== */
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== Form Elements ===== */
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+/* ===== Sections ===== */
+
+section {
+    padding-block: var(--space-xl);
+}
+
+/* ===== Selection ===== */
+
+::selection {
+    background: var(--color-accent);
+    color: #000;
 }
