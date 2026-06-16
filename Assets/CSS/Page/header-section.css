@@ -1,0 +1,63 @@
+/* ===== Hero ===== */
+
+.hero {
+    padding: 6rem 0;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1.5rem;
+
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    background: #fff7d6;
+    color: #8a5a00;
+    border-radius: 999px;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 1.5rem auto 0;
+
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: #4b5563;
+}
+
+.hero-actions {
+    margin-top: 2rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 1rem 2rem;
+
+    font-size: 1rem;
+    font-weight: 700;
+
+    color: #ffffff;
+    background: #111827;
+
+    text-decoration: none;
+    border-radius: 8px;
+
+    transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
