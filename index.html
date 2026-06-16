@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="Assets/CSS/main.css">
     <link rel="stylesheet" href="Assets/CSS/Page/header.css">
     <link rel="stylesheet" href="Assets/CSS/Page/footer.css">
+    <link rel="stylesheet" href="Assets/CSS/Page/body.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -38,20 +39,36 @@
 </header>
 
     <!-- Main Content Section -->
-    <main>
-        <section id="analyzer">
-            <div class="container">
-                <h2>Analyze Your Image</h2>
+   <main>
+    <section id="analyzer">
+        <div class="container">
 
-                <!-- Tool UI Goes Here -->
-                <input type="file" accept="image/*">
+            <h2>Analyze Your Image</h2>
 
-                <div id="results">
-                    <p>Upload an image to begin analysis.</p>
+            <input type="file" accept="image/*">
+
+            <!-- Panel 1: Image Display -->
+            <div class="panel panel-image" id="imagePanel">
+                <p class="placeholder">Your uploaded image will appear here</p>
+                <img id="uploadedImage" alt="" />
+            </div>
+
+            <!-- Panel 2: Color Output -->
+            <div class="panel panel-colors" id="colorPanel">
+                <p class="placeholder">Extracted colors will appear here</p>
+
+                <div class="color-grid">
+                    <!-- dynamically generated color blocks -->
+                    <div class="color-box"></div>
+                    <div class="color-box"></div>
+                    <div class="color-box"></div>
+                    <div class="color-box"></div>
                 </div>
             </div>
-        </section>
-    </main>
+
+        </div>
+    </section>
+</main>
 
     <!-- Footer Section -->
  <footer class="site-footer">
@@ -78,6 +95,9 @@
 
     </div>
 </footer>
+<!--JS source -->
+<script src="Assets/JS/main.js" defer></script>
+
 
 </body>
 </html>
